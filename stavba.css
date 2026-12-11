@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; background: #f3f4f6; color: #242424; max-width: 800px; margin: 32px auto; padding: 0 20px; line-height: 1.6; }
+.stavba { color: #4A235A; background: white; border: 2px solid currentColor; border-radius: 12px; padding: 24px; }
+.stavba img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 8px; }
+.lokacija { border-bottom: 1px solid #ddd; }
+nav a { color: #4A235A; font-weight: bold; }
